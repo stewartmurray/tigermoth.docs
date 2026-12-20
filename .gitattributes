@@ -1,0 +1,4 @@
+# Every text file of this repository is held with plain line feeds, in the
+# repository and in every working copy. What is built from these files must
+# not depend on the machine that checked them out.
+* text=auto eol=lf

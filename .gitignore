@@ -1,0 +1,7 @@
+# The built site is made fresh each time and is never committed.
+site/
+
+# A local Python environment used for previewing.
+.venv/
+venv/
+__pycache__/

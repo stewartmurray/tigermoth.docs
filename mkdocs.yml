@@ -1,0 +1,50 @@
+site_name: Tigermoth Documentation
+site_description: User documentation for the Tigermoth Standard Forest Description workbook
+
+docs_dir: docs
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  # The fonts of the reader's own computer: no font is fetched from another
+  # site.
+  font: false
+
+markdown_extensions:
+  - tables
+  # Call-out boxes. Allowed only in the part of a worksheet page that is
+  # written for people: see PAGE-FORMAT.md.
+  - admonition
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+# The menu of the website. A pull request may change the menu; the build that
+# publishes these pages fixes every other setting of this file and refuses a
+# change to one (CONTRIBUTING.md, "What the build refuses").
+nav:
+  - Home: index.md
+  - The workbook:
+    - Overview: description/index.md
+    - Plunits: description/plunits.md
+    - Replanting: description/replanting.md
+  - Working with Claude:
+    - Overview: skills/index.md
+    - The rules Claude works by: skills/start.md
+    - Check the replanting options: skills/check-replanting/SKILL.md
