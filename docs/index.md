@@ -12,7 +12,7 @@ These pages explain the Standard Forest Description workbook: the Excel workbook
 For each worksheet you will find:
 
 - what the worksheet is for, and what happens when it is absent;
-- what every column means and which values it takes;
+- what every column means and the values it takes;
 - how the rows are read;
 - how the worksheet depends on the other worksheets;
 - the checks the product makes, with each message as the product shows it, what it means and how to fix it;
